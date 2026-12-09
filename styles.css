@@ -1,0 +1,123 @@
+/* TRAILCRAFT — app appearance */
+#trailcraft, #trailcraft * { box-sizing: border-box; }
+body { margin:0; background:#f3f6f4; color:#18332d; font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+#trailcraft { --accent:#126b6a; --ink:#18332d; --muted:#586e67; --line:#dbe5df; max-width:1060px; margin:auto; padding:20px clamp(14px,4vw,36px) 50px; }
+#trailcraft h1,#trailcraft h2,#trailcraft h3,#trailcraft p { margin:0 0 12px; }
+#trailcraft h1 { font-size:clamp(28px,5vw,46px); line-height:1.08; letter-spacing:-.035em; }
+#trailcraft h2 { font-size:24px; line-height:1.2; letter-spacing:-.02em; }
+#trailcraft h3 { font-size:18px; line-height:1.3; }
+#trailcraft .muted,#trailcraft small { color:var(--muted); }
+#trailcraft .eyebrow { font-size:12px; font-weight:800; letter-spacing:.13em; text-transform:uppercase; }
+#trailcraft .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:20px; }
+#trailcraft .brand { font-size:23px; font-weight:850; letter-spacing:-.045em; color:var(--accent); }
+#trailcraft .nav,#trailcraft .actions,#trailcraft .line { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+#trailcraft .line { justify-content:space-between; }
+#trailcraft button,#trailcraft .file-label { font:inherit; font-weight:700; border:1px solid transparent; border-radius:12px; padding:11px 15px; cursor:pointer; color:white; background:var(--accent); min-height:44px; text-align:center; text-decoration:none; }
+#trailcraft button:hover,#trailcraft .file-label:hover { filter:brightness(.94); }
+#trailcraft button:focus-visible,#trailcraft input:focus-visible,#trailcraft textarea:focus-visible,#trailcraft select:focus-visible { outline:3px solid #e9b85a; outline-offset:2px; }
+#trailcraft button:disabled { opacity:.48; cursor:not-allowed; }
+#trailcraft button.secondary,#trailcraft .file-label.secondary { background:#fff; color:var(--ink); border-color:var(--line); }
+#trailcraft button.danger { background:#fff; color:#a33d37; border-color:#edd6d3; }
+#trailcraft button.active { background:var(--accent); color:white; }
+#trailcraft button.compact { padding:7px 11px; min-height:40px; font-size:14px; }
+#trailcraft .hero { background:var(--accent); color:white; border-radius:24px; padding:clamp(25px,6vw,52px); margin-bottom:20px; position:relative; overflow:hidden; }
+#trailcraft .hero p { max-width:570px; color:#fff; }
+#trailcraft .hero .eyebrow { color:#fff; opacity:.86; }
+#trailcraft .hero button { background:white; color:var(--accent); }
+#trailcraft .hero .secondary { background:transparent; color:white; border-color:#ffffff80; }
+#trailcraft .card { background:white; border:1px solid var(--line); border-radius:20px; padding:clamp(16px,3vw,25px); margin-bottom:14px; min-width:0; box-shadow:0 4px 14px #153e2c06; }
+#trailcraft .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr)); gap:14px; }
+#trailcraft .grid .card { margin:0; }
+#trailcraft .stack { display:grid; gap:12px; }
+#trailcraft .stack > .card { margin:0; }
+#trailcraft .field { display:block; font-size:14px; font-weight:700; margin:0 0 13px; }
+#trailcraft input:not([type=checkbox]):not([type=radio]),#trailcraft textarea,#trailcraft select { display:block; width:100%; max-width:100%; border:1px solid #bdccc4; border-radius:10px; padding:11px 12px; margin-top:5px; color:var(--ink); background:#fff; font-size:16px; line-height:1.4; font-family:inherit; }
+#trailcraft input[type=color] { height:48px; padding:5px; }
+#trailcraft input[type=checkbox],#trailcraft input[type=radio] { accent-color:var(--accent); width:20px; height:20px; flex-shrink:0; }
+#trailcraft .check { display:flex; align-items:center; gap:10px; font-weight:600; padding:6px 0; }
+#trailcraft textarea { min-height:86px; resize:vertical; }
+#trailcraft .cols { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr)); gap:0 14px; }
+#trailcraft .pill { display:inline-block; font-size:12px; font-weight:750; border-radius:99px; background:#edf4ee; color:#325e4c; padding:5px 10px; margin:0 6px 8px 0; }
+#trailcraft .cover { display:block; width:100%; aspect-ratio:16/7; object-fit:cover; border-radius:13px; margin-bottom:14px; background:#e4eee6; }
+#trailcraft .placeholder { display:grid; place-items:center; font-size:44px; background:linear-gradient(135deg,#e0efe5,#f5ecd9); }
+#trailcraft .notice { background:#eef5ee; border:1px solid #c8dccd; color:#234b36; border-radius:12px; padding:12px 15px; margin:0 0 14px; overflow-wrap:anywhere; }
+#trailcraft .notice.error { background:#fff0ed; border-color:#edc9c1; color:#8a3328; }
+#trailcraft .progress { height:9px; background:#e1eae4; border-radius:20px; overflow:hidden; margin:12px 0 20px; }
+#trailcraft .progress > div { height:100%; background:var(--accent); transition:width .2s; }
+#trailcraft .play { max-width:690px; margin:auto; }
+#trailcraft .play .card { padding:clamp(18px,5vw,35px); }
+#trailcraft .big { font-size:34px; font-weight:850; letter-spacing:-.04em; }
+#trailcraft .choice { display:flex; align-items:center; gap:12px; padding:12px; border:1px solid var(--line); border-radius:12px; margin-bottom:8px; cursor:pointer; }
+#trailcraft .full { width:100%; }
+#trailcraft .media { display:block; max-width:100%; max-height:320px; border-radius:12px; margin:10px 0; }
+#trailcraft audio { width:100%; }
+#trailcraft .qr { background:white; padding:10px; display:inline-block; max-width:100%; }
+#trailcraft .qr img,#trailcraft .qr canvas { max-width:100%; height:auto; }
+#trailcraft .table-scroll { overflow-x:auto; }
+#trailcraft table { border-collapse:collapse; width:100%; text-align:left; }
+#trailcraft th,#trailcraft td { border-bottom:1px solid var(--line); padding:10px; vertical-align:top; }
+#trailcraft details { border-top:1px solid var(--line); padding:10px 0; }
+#trailcraft summary { cursor:pointer; font-weight:700; }
+#trailcraft .pre { white-space:pre-wrap; overflow-wrap:anywhere; }
+#trailcraft .footer { margin-top:24px; font-size:13px; color:var(--muted); }
+#trailcraft .loading { padding:35px; text-align:center; }
+#trailcraft [hidden] { display:none !important; }
+@media(max-width:560px) { #trailcraft .nav { width:100%; } #trailcraft .nav button { flex:1; padding:8px; font-size:13px; } #trailcraft .actions > button { flex-grow:1; } }
+@media print { body { background:white; } #trailcraft .top,#trailcraft .footer,#trailcraft button,#trailcraft .no-print { display:none !important; } #trailcraft .card { box-shadow:none; border:1px solid #bbb; } }
+
+/* V2 — per-adventure design studio, scoped away from creator UI */
+#trailcraft .preset-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:9px;margin:16px 0 24px;}
+#trailcraft .preset-tile {display:flex;flex-direction:column;align-items:stretch;gap:9px;background:white;color:#18332d;border:1px solid var(--line);text-align:left;font-size:13px;padding:10px;}
+#trailcraft .preset-tile[aria-pressed=true] {border:2px solid #126b6a;box-shadow:0 0 0 2px #126b6a20;}
+#trailcraft .preset-swatches {display:flex;height:29px;overflow:hidden;border-radius:5px;border:1px solid #00000012;}
+#trailcraft .preset-swatches i {flex:1;}
+#trailcraft .studio-grid {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:22px;align-items:start;}
+#trailcraft .studio-grid>div {min-width:0;}
+#trailcraft .brand-stage {--accent:var(--b-accent);--ink:var(--b-card-ink);--line:var(--b-line);--muted:var(--b-card-ink);--b-radius:22px;--b-button-radius:13px;--b-heading:inherit;background-color:var(--b-bg);color:var(--b-ink);padding:clamp(16px,4vw,36px);border-radius:var(--b-radius);overflow-wrap:anywhere;}
+#trailcraft .brand-stage[data-font=editorial] {--b-heading:Georgia,'Times New Roman',serif;}
+#trailcraft .brand-stage[data-font=bold] {--b-heading:'Arial Black','Arial Rounded MT Bold',Arial,sans-serif;}
+#trailcraft .brand-stage[data-font=mono] {--b-heading:ui-monospace,'Courier New',monospace;}
+#trailcraft .brand-stage[data-shape=square] {--b-radius:4px;--b-button-radius:3px;}
+#trailcraft .brand-stage[data-shape=pill] {--b-radius:34px;--b-button-radius:99px;}
+#trailcraft .brand-stage[data-pattern=grid] {background-image:linear-gradient(90deg,#88888817 1px,transparent 1px),linear-gradient(#88888817 1px,transparent 1px);background-size:26px 26px;}
+#trailcraft .brand-stage[data-pattern=dots] {background-image:radial-gradient(#88888833 1px,transparent 1.5px);background-size:17px 17px;}
+#trailcraft .brand-stage[data-pattern=stripes] {background-image:repeating-linear-gradient(135deg,transparent 0 19px,#88888816 19px 22px);}
+#trailcraft .brand-stage h1,#trailcraft .brand-stage h2,#trailcraft .brand-stage h3 {font-family:var(--b-heading);letter-spacing:-.045em;line-height:1.02;}
+#trailcraft .brand-stage h1 {font-size:clamp(34px,6vw,60px);}
+#trailcraft .brand-stage .card {background:var(--b-surface);color:var(--b-card-ink);border-radius:var(--b-radius);border:1px solid var(--b-line);box-shadow:none;}
+#trailcraft .brand-stage button,#trailcraft .brand-stage .file-label,#trailcraft .brand-stage .preview-button {background:var(--b-accent);color:var(--b-on-accent);border-radius:var(--b-button-radius);font-weight:750;}
+#trailcraft .brand-stage button.secondary,#trailcraft .brand-stage .file-label.secondary {background:var(--b-surface);color:var(--b-card-ink);border-color:var(--b-line);}
+#trailcraft .brand-stage input:not([type=checkbox]):not([type=radio]),#trailcraft .brand-stage textarea,#trailcraft .brand-stage select {background:var(--b-surface);color:var(--b-card-ink);border-color:var(--b-card-ink);border-radius:var(--b-button-radius);}
+#trailcraft .brand-stage input::placeholder,#trailcraft .brand-stage textarea::placeholder {color:var(--b-card-ink);opacity:.72;}
+#trailcraft .brand-stage .muted {color:inherit;opacity:.88;}
+#trailcraft .brand-stage .pill {background:var(--b-surface);color:var(--b-card-ink);border:1px solid var(--b-line);}
+#trailcraft .brand-stage .progress {background:var(--b-surface);border:1px solid var(--b-line);}
+#trailcraft .brand-stage .hero {background:var(--b-accent);color:var(--b-on-accent);border-radius:var(--b-radius);}
+#trailcraft .brand-stage .hero p,#trailcraft .brand-stage .hero .eyebrow {color:var(--b-on-accent);}
+#trailcraft .brand-intro {padding:6px 0 18px;}
+#trailcraft .brand-stage[data-layout=center] .brand-intro,#trailcraft .brand-stage[data-layout=center] .hero {text-align:center;}
+#trailcraft .brand-stage[data-layout=center] .hero p {margin-left:auto;margin-right:auto;}
+#trailcraft .brand-mark {display:inline-grid;place-items:center;background:var(--b-accent);color:var(--b-on-accent);border-radius:var(--b-button-radius);min-width:48px;min-height:48px;padding:4px 12px;font-size:28px;font-weight:800;margin-bottom:12px;max-width:100%;}
+#trailcraft .brand-logo {display:block;max-width:160px;max-height:76px;object-fit:contain;margin:0 0 12px;}
+#trailcraft .brand-stage[data-layout=center] .brand-logo {margin-left:auto;margin-right:auto;}
+#trailcraft .brand-kicker {font-size:11px;letter-spacing:.15em;font-weight:850;text-transform:uppercase;}
+#trailcraft .brand-art {min-height:130px;aspect-ratio:2.1;display:grid;place-items:center;background:var(--b-surface);border:1px solid var(--b-line);position:relative;overflow:hidden;border-radius:var(--b-radius);margin-bottom:20px;isolation:isolate;}
+#trailcraft .brand-art::before {content:'';position:absolute;width:60%;aspect-ratio:1;background:var(--b-accent);border-radius:50%;left:-12%;bottom:-65%;z-index:-1;}
+#trailcraft .brand-art::after {content:'';position:absolute;width:50%;aspect-ratio:1;background:var(--b-detail);transform:rotate(36deg);right:-13%;top:-40%;z-index:-1;opacity:.85;}
+#trailcraft .brand-art span {font-size:clamp(48px,10vw,100px);line-height:1;color:var(--b-card-ink);}
+#trailcraft .brand-stage .cover {aspect-ratio:16/9;border-radius:var(--b-radius);margin-bottom:18px;}
+#trailcraft .play-brand {display:flex;align-items:center;gap:10px;font-size:13px;font-weight:800;letter-spacing:.025em;margin-bottom:20px;}
+#trailcraft .play-brand .brand-logo {max-width:70px;max-height:44px;margin:0;}
+#trailcraft .play-brand .brand-mark {min-width:38px;min-height:38px;font-size:20px;margin:0;}
+#trailcraft .task-art {width:100%;max-height:350px;object-fit:contain;}
+#trailcraft .design-preview {padding:16px;}
+#trailcraft .design-preview .brand-art {min-height:90px;}
+#trailcraft .design-preview .brand-art span {font-size:55px;}
+#trailcraft .design-preview h2 {font-size:clamp(26px,4vw,37px);}
+#trailcraft .design-preview p {font-size:14px;}
+#trailcraft .design-preview .brand-kicker {font-size:10px;}
+#trailcraft .preview-button {padding:12px;text-align:center;font-size:14px;}
+#trailcraft .preview-challenge {margin:10px 0 0;}
+#trailcraft .brand-stage .hero .brand-mark {background:var(--b-surface);color:var(--b-card-ink);}
+@media(max-width:720px) {#trailcraft .studio-grid {grid-template-columns:1fr;} #trailcraft .brand-stage {padding:18px;} }
+@media print {#trailcraft .brand-stage {background:white!important;color:black!important;} #trailcraft .brand-stage .card {background:white!important;color:black!important;} }
